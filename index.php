@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Лабораторная работа 1</title>
+    <title>Лабораторные работы</title>
 </head>
 <body>
     <h1>Лабораторная работа №1</h1>
