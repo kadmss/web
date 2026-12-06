@@ -2,17 +2,6 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Лабораторные работы</title>
-</head>
-<body>
-    <h1>Лабораторная работа №1</h1>
-    
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Лабораторные работы</title>
     <style>
