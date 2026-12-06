@@ -8,9 +8,7 @@
     <h1>Лабораторная работа №1</h1>
     
 </body>
-</html><?php
-declare(strict_types=1);
-?>
+</html>
 <!DOCTYPE html>
 <html lang="ru">
 <head>
