@@ -34,10 +34,10 @@ declare(strict_types=1);
     <ul>
         <li><a href="lab2/for.php">Цикл for</a></li>
         <li><a href="lab2/while.php">Цикл while</a></li>
-        <li><a href="lab2/table_my.php">Таблица умножения</a></li>
-        <li><a href="lab2/menu_my.php">Меню с foreach</a></li>
+        <li><a href="lab2/table.php">Таблица умножения</a></li>
+        <li><a href="lab2/menu.php">Меню с foreach</a></li>
         <li><a href="lab2/functions.php">Функции swap и map</a></li>
-        <li><a href="lab2/gettable_my.php">Функция getTable</a></li>
+        <li><a href="lab2/gettable.php">Функция getTable</a></li>
         <li><a href="lab2/getmenu.php">Функция getMenu</a></li>
     </ul>
 
@@ -46,7 +46,7 @@ declare(strict_types=1);
         <li><a href="lab3/strings.php">Обработка строк</a></li>
         <li><a href="lab3/date.php">Дата и время</a></li>
         <li><a href="lab3/constants.php">Константы PHP</a></li>
-        <li><a href="lab3/functions_my.php">Функции модулей PHP</a></li>
+        <li><a href="lab3/functions.php">Функции модулей PHP</a></li>
         <li><a href="lab3/site/index.php">Макет сайта</a></li>
     </ul>
 
