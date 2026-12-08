@@ -53,10 +53,10 @@ $firstLetter = mb_substr($name, 0, 1, 'UTF-8');
 $name = mb_strtoupper($firstLetter, 'UTF-8') . mb_substr($name, 1, null, 'UTF-8');
 $validEmail = filter_var($email, FILTER_VALIDATE_EMAIL) !== false;
 ?>
-    <p>Логин: <?= htmlspecialchars($login, 'UTF-8') ?></p>
+    <p>Логин: <?= htmlspecialchars($login) ?></p>
     <p><?= $strongPassword ? 'Пароль соответствует требованиям.' : 'Пароль не соответствует требованиям.' ?></p>
-    <p>Имя: <?= htmlspecialchars($name, 'UTF-8') ?></p>
+    <p>Имя: <?= htmlspecialchars($name) ?></p>
     <p><?= $validEmail ? 'Адрес электронной почты корректен.' : 'Адрес электронной почты некорректен.' ?></p>
-    <p>Код: <code><?= htmlspecialchars($code, 'UTF-8') ?></code></p>
+    <p>Код: <code><?= htmlspecialchars($code) ?></code></p>
 </body>
 </html>
