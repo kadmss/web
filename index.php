@@ -28,6 +28,7 @@ declare(strict_types=1);
         <li><a href="lab1/match.php">Конструкция match</a></li>
         <li><a href="lab1/array.php">Массивы</a></li>
         <li><a href="lab1/constant.php">Константы</a></li>
+        <li><a href="lab1/phpinfo.php">phpinfo</a></li>
     </ul>
 
     <h1>Лабораторная работа 2</h1>
