@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$to = ''; // Укажите свой рабочий e-mail.
+$to = 'twinkyo557@gmail.com';
 $subject = '';
 $body = '';
 $message = '';
