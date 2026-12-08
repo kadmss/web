@@ -5,7 +5,7 @@ declare(strict_types=1);
 ЗАДАНИЕ 1
 - Создайте переменную $day и присвойте ей с помощью функции date('N') номер текущего дня недели.
 */
-$day = date('7');
+$day = date('N');
 ?>
 <!DOCTYPE html>
 <html lang="ru">
