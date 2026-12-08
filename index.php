@@ -50,5 +50,12 @@ declare(strict_types=1);
         <li><a href="lab3/site/index.php">Макет сайта</a></li>
     </ul>
 
+    <h1>Лабораторная работа 4</h1>
+    <ul>
+        <li><a href="lab4/index.php">Сайт школы с GET и POST</a></li>
+        <li><a href="lab4/calculator.php">Онлайн-калькулятор</a></li>
+    </ul>
+
+
 </body>
 </html>
