@@ -29,5 +29,16 @@ declare(strict_types=1);
         <li><a href="lab1/array.php">Массивы</a></li>
         <li><a href="lab1/constant.php">Константы</a></li>
     </ul>
+
+    <h1>Лабораторная работа 2</h1>
+    <ul>
+        <li><a href="lab2/for.php">Цикл for</a></li>
+        <li><a href="lab2/while.php">Цикл while</a></li>
+        <li><a href="lab2/table_my.php">Таблица умножения</a></li>
+        <li><a href="lab2/menu_my.php">Меню с foreach</a></li>
+        <li><a href="lab2/functions.php">Функции swap и map</a></li>
+        <li><a href="lab2/gettable_my.php">Функция getTable</a></li>
+        <li><a href="lab2/getmenu.php">Функция getMenu</a></li>
+    </ul>
 </body>
 </html>
