@@ -56,7 +56,28 @@ declare(strict_types=1);
         <li><a href="lab4/index.php">Сайт школы с GET и POST</a></li>
         <li><a href="lab4/calculator.php">Онлайн-калькулятор</a></li>
     </ul>
+<h1>Лабораторная работа 5</h1>
+    <ul>
+        <li><a href="lab5/file.php">Гостевая книга</a></li>
+        <li><a href="lab5/upload.php">Загрузка изображения</a></li>
+        <li><a href="lab5/upload/index.php">Галерея изображений</a></li>
+        <li><a href="lab4/index.php?id=contact">Обратная связь</a></li>
+    </ul>
 
+    <h1>Лабораторная работа 6</h1>
+    <ul>
+        <li><a href="lab6/cookie.php">Счётчик посещений с cookie</a></li>
+        <li><a href="lab6/session/page1.php">История посещений в сессии</a></li>
+    </ul>
 
+    <h1>Лабораторная работа 7</h1>
+    <ul>
+        <li><a href="lab7/users.php">Классы пользователей и наследование</a></li>
+    </ul>
+
+    <h1>Лабораторная работа 8</h1>
+    <ul>
+        <li><a href="lab8/gbook.php">Гостевая книга с MySQL</a></li>
+    </ul>
 </body>
 </html>
