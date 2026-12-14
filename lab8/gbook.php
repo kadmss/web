@@ -60,7 +60,7 @@ if (!is_file($config)) {
                 $msg = readField($_POST, 'msg');
 
                 if ($name === '' || $msg === '' || filter_var($email, FILTER_VALIDATE_EMAIL) === false) {
-                    $error = 'Введите имя, действительный адрес E-mail и сообщение.';
+                    $error = 'Введите имя, действительный адрес E-mail и любое сообщение.';
                 } else {
                     $safeName = htmlspecialchars($name);
                     $safeEmail = htmlspecialchars($email);
